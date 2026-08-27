@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Rack32 32-Band Equalizer</title>
+<style>
+  body { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 6rem;
+         font: 16px/1.65 -apple-system, "Segoe UI", system-ui, sans-serif;
+         color: #1d1f22; background: #fbfaf7; }
+  h1 { font-size: 1.6rem; letter-spacing: -0.01em; margin-bottom: 0.25rem; }
+  .meta { color: #6f6a61; font-size: 0.85rem; margin-bottom: 2.5rem; }
+  h2 { font-size: 1.05rem; margin-top: 2.25rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin: 0.35rem 0; }
+  a { color: #b5761f; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #e4e0d8;
+           color: #6f6a61; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — Rack32 32-Band Equalizer</h1>
+<p class="meta">Last updated: 27 August 2026</p>
+
+<h2>Summary</h2>
+<p>Rack32 does not collect, store, transmit or sell any personal or user data. All audio processing happens locally in your browser and never leaves your computer.</p>
+
+<h2>What the extension does</h2>
+<p>Rack32 applies a 32-band graphic equalizer to the audio of a browser tab that you explicitly turn it on for. When you press "Turn on", the extension obtains the audio stream of that tab, passes it through a Web Audio filter graph inside the browser, and plays the result back through your speakers.</p>
+
+<h2>Audio</h2>
+<ul>
+  <li>Audio is captured only for the tab you turn the equalizer on for, and only after you click the extension icon and press "Turn on".</li>
+  <li>The audio stream is processed in memory and played back immediately.</li>
+  <li>Audio is never recorded, saved to disk, uploaded, transmitted to any server, or shared with anyone.</li>
+  <li>Capture stops when you turn the equalizer off, close the tab, or navigate away from it.</li>
+  <li>No video, camera or microphone input is ever accessed.</li>
+</ul>
+
+<h2>Data stored on your device</h2>
+<p>The extension stores your own equalizer settings locally, using the browser's extension storage:</p>
+<ul>
+  <li>The positions of the 32 faders.</li>
+  <li>The preamp level.</li>
+  <li>The selected preset.</li>
+  <li>The identifier of the tab currently being processed, kept only for the duration of the browser session.</li>
+</ul>
+<p>This information stays on your device, is not synced, and is not sent anywhere. Removing the extension deletes it.</p>
+
+<h2>What the extension does not do</h2>
+<ul>
+  <li>It does not make any network requests.</li>
+  <li>It does not read, modify or observe the content of web pages, and it uses no content scripts.</li>
+  <li>It does not collect browsing history, URLs, page titles, personal information, health or financial data, or authentication information.</li>
+  <li>It contains no analytics, tracking, advertising or third-party code.</li>
+  <li>It does not execute remote code.</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>tabCapture</strong> — to obtain the audio of the tab you enable the equalizer on, so it can be equalized and played back.</li>
+  <li><strong>offscreen</strong> — Manifest V3 service workers cannot host an AudioContext; the offscreen document is where the equalizer runs and plays the audio back.</li>
+  <li><strong>storage</strong> — to remember your fader positions, preamp level and preset on your own device.</li>
+  <li><strong>activeTab</strong> — your click on the extension icon is what authorises access to the current tab, which is the basis for starting capture on it.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The extension is not directed at children and collects no data from anyone, regardless of age.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be published at this address with a new "last updated" date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
+
+<footer>Rack32 32-Band Equalizer &middot; This policy applies to the extension published on the Chrome Web Store.</footer>
+
+</body>
+</html>

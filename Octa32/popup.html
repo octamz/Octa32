@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>Octa32</title>
+  </head>
+  <body>
+    <div class="plate">
+      <header class="head">
+        <div class="brand">
+          <div class="mark">OCTA<span>32</span></div>
+          <div class="sub">32-band graphic equalizer &middot; 1/3 octave</div>
+        </div>
+
+        <div class="head-right">
+          <div class="status" id="status">Off &mdash; audio plays untouched</div>
+          <button class="power" id="power" type="button" aria-pressed="false">
+            <span class="led" aria-hidden="true"></span>
+            <span class="power-label" id="powerLabel">Turn on</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="screen">
+        <canvas id="curve" width="704" height="104"></canvas>
+        <div class="readout" id="readout">&mdash;</div>
+      </section>
+
+      <section class="bay-wrap">
+        <div class="scale" aria-hidden="true">
+          <span>+18</span><span>+9</span><span>0</span><span>&minus;9</span><span>&minus;18</span>
+        </div>
+        <div class="bay" id="bay"></div>
+      </section>
+
+      <div class="freq-row" id="freqRow" aria-hidden="true"></div>
+
+      <footer class="foot">
+        <label class="preamp">
+          <span class="cap-label">Preamp</span>
+          <input type="range" id="preamp" min="-18" max="12" step="0.5" value="0" />
+          <output id="preampOut">0.0 dB</output>
+        </label>
+
+        <div class="controls">
+          <button type="button" id="trim" class="btn">Auto trim</button>
+          <select id="preset" aria-label="Preset"></select>
+          <button type="button" id="reset" class="btn">Reset</button>
+        </div>
+      </footer>
+
+      <p class="hint" id="hint">Drag across the faders to draw a curve. Double-click a fader to zero it.</p>
+    </div>
+
+    <script src="bands.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
